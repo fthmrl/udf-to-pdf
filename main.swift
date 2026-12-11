@@ -16,6 +16,9 @@ let UYGULAMA_ADI = "UDF to PDF"
 let YENILIKLER: [Int: [String]] = [
     1: ["UYAP .udf evrakını biçimiyle, sayfa sınırı olmadan PDF'e çevirir.",
         "Finder'da sağ tık → Hizmetler → \"UDF'yi PDF'e Çevir\" ile de kullanılabilir."],
+    2: ["Hizalama düzeltildi: sekmeyle hizalanan satırlar (DOSYA NO : ..., DAVACI : ... gibi) evraktaki durak noktalarıyla, durak tanımı yoksa UYAP'taki gibi 72 puntoluk adımlarla hizalanır; sağa ve ortaya hizalı duraklar da desteklenir.",
+        "Asılı girinti (Hanging) ve satır aralığı uygulanır; satır yüksekliği paragraftaki yazı puntosuna göre hesaplanır, sayfa kırılımı UYAP'a yaklaşır.",
+        "İlk sayfadaki antet (logo) PDF'e eklenir ve resimler evraktaki boyutuyla çıkar."],
 ]
 
 let uygulamaYolu = Bundle.main.bundleURL
